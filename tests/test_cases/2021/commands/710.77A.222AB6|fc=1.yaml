@@ -1,0 +1,9 @@
+command_id: 710.77A.222AB6|fc=1
+test_cases:
+- expected_values:
+    CADDY_RANGE_PRI_RAW: 590
+    CADDY_RANGE_TOTAL_RAW: 590
+    CADDY_RANGE_UNIT: KM
+  response: |-
+    77A100A622AB6024E02
+    77A214E07FD00AAAAAA

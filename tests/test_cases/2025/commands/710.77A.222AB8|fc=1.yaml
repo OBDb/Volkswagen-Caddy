@@ -1,0 +1,47 @@
+command_id: 710.77A.222AB8|fc=1
+test_cases:
+- expected_values:
+    CADDY_2AB8_RAW: 0
+  response: |-
+    77A100B622AB8000000
+    77A210000000000AAAA
+- expected_values:
+    CADDY_2AB8_RAW: 273
+  response: |-
+    77A100B622AB8011100
+    77A210000000000AAAA
+- expected_values:
+    CADDY_2AB8_RAW: 278
+  response: |-
+    77A100B622AB8011600
+    77A210000000000AAAA
+- expected_values:
+    CADDY_2AB8_RAW: 279
+  response: |-
+    77A100B622AB8011700
+    77A210000000000AAAA
+- expected_values:
+    CADDY_2AB8_RAW: 281
+  response: |-
+    77A100B622AB8011900
+    77A210000000000AAAA
+- expected_values:
+    CADDY_2AB8_RAW: 434
+  response: |-
+    77A100B622AB801B200
+    77A210000000000AAAA
+- expected_values:
+    CADDY_2AB8_RAW: 435
+  response: |-
+    77A100B622AB801B300
+    77A210000000000AAAA
+- expected_values:
+    CADDY_2AB8_RAW: 437
+  response: |-
+    77A100B622AB801B500
+    77A210000000000AAAA
+- expected_values:
+    CADDY_2AB8_RAW: 473
+  response: |-
+    77A100B622AB801D900
+    77A210000000000AAAA

@@ -1,0 +1,31 @@
+command_id: 7E1.7E9.22101A
+test_cases:
+- expected_values:
+    CADDY_ODO_101A: 61265
+  response: |-
+    7E90762101A4FEF0000
+    7E90762101A51EF0000
+    CAN ERROR
+- expected_values:
+    CADDY_ODO_101A: 61263
+  response: |-
+    7E90762101A4FEF0000
+    CAN ERROR
+- expected_values:
+    CADDY_ODO_101A: 61286
+  response: |-
+    7E90762101A65EF0000
+    7E90762101A66EF0000
+    CAN ERROR
+- expected_values:
+    CADDY_ODO_101A: 61293
+  response: |-
+    7E90762101A6DEF0000
+    CAN ERROR
+- expected_values:
+    CADDY_ODO_101A: 61323
+  response: |-
+    7E90762101A8BEF0000
+    > 7E0.7E8.221159
+    > 710.77A.222A0B
+    CAN ERROR

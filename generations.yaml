@@ -1,0 +1,12 @@
+references:
+  - "https://en.wikipedia.org/wiki/Volkswagen_Caddy"
+
+generations:
+  - name: "Third Generation (2K)"
+    start_year: 2003
+    end_year: 2020
+    description: "Compact van and MPV on the PQ35 platform, facelifted in 2010 and 2015, with TSI, TDI and EcoFuel engines."
+  - name: "Fourth Generation (SK)"
+    start_year: 2020
+    end_year: null
+    description: "Compact van and MPV on the MQB Evo platform shared with the Golf 8, with TSI and TDI engines, a seven-speed DSG, and an eHybrid from 2024."
