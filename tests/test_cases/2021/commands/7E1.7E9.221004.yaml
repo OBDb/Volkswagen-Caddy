@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.221004
+test_cases:
+- expected_values:
+    CADDY_TCM_1004_RAW: 2
+  response: |-
+    7E9056210040002AAAA
+    > 70B.2218A2|fc=1
+    CAN ERROR

@@ -1,0 +1,24 @@
+command_id: 7E1.7E9.223841
+test_cases:
+- expected_values:
+    CADDY_ODO_TCM: 61084
+  response: |-
+    7E90762384118520900
+    > 710.77A.222AB7|fc=1
+    CAN ERROR
+- expected_values:
+    CADDY_ODO_TCM: 61047.7
+  response: |-
+    7E907623841A4500900
+    7E907623841AD500900
+    CAN ERROR
+- expected_values:
+    CADDY_ODO_TCM: 61024.5
+  response: |-
+    7E907623841C54F0900
+    CAN ERROR
+- expected_values:
+    CADDY_ODO_TCM: 61054.2
+  response: |-
+    7E907623841EE500900
+    CAN ERROR
